@@ -6,6 +6,11 @@
 
 from deep_rl import *
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 # DQN
 def dqn_cart_pole():
     game = 'CartPole-v0'
