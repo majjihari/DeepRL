@@ -1,4 +1,9 @@
 import matplotlib.pyplot as plt
+
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
 plt.rc('text', usetex=True)
 import os
 os.environ["PATH"] += os.pathsep + '/Library/TeX/texbin'

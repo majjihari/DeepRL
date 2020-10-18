@@ -1,6 +1,11 @@
 from setuptools import setup, find_packages
 import sys
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 print('Please install OpenAI Baselines (commit 8e56dd) and requirement.txt')
 if not (sys.version.startswith('3.5') or sys.version.startswith('3.6')):
     raise Exception('Only Python 3.5 and 3.6 are supported')
