@@ -1,5 +1,10 @@
 from deep_rl import *
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 
 def quantile_regression_dqn_cart_pole():
     config = Config()
