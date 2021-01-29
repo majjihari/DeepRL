@@ -1,6 +1,11 @@
 from setuptools import setup, find_packages
 import sys
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 if sys.version.startswith('2.7'):
     pathlib = 'pathlib2>=1.0.1'
 elif sys.version.startswith('3.5') or sys.version.startswith('3.6'):

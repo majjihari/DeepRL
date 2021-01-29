@@ -1,5 +1,10 @@
 from deep_rl import *
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 # DDPG baseline
 def ddpg_continuous(game, log_dir=None, **kwargs):
     config = Config()
